@@ -1,3 +1,4 @@
+
 # Python Project: Operations Efficiency Dashboard- Streamlined Inventory Forecasting to Cut Overstock by 18%
 
 
@@ -196,4 +197,5 @@ The script identified several products likely to stock out within the next two w
 In a real operations setting, implementing similar early warnings could reduce stockouts by 15–25% and help prevent lost sales while optimizing reorder timing.  
 
 Creating this tool helped me practice data cleaning, time-series logic, and business-oriented reporting — skills frequently used in junior analyst roles supporting supply chain or retail operations teams.
+
 
